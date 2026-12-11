@@ -70,3 +70,15 @@ of the following additional features:
 
 These results represent manual developer verification,
 not automated frontend test coverage.
+
+
+### Manual regression test — assignment completion persists
+
+1. Sign in with a test account.
+2. Create an assignment with a title, subject and deadline.
+3. Mark the assignment as complete.
+4. Refresh the page and check its status in the assignment list.
+
+Expected result: The assignment is still marked as complete after refreshing.
+
+Result: Pending execution.
