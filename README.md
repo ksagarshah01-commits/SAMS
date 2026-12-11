@@ -109,6 +109,14 @@ http://localhost:5173
 7. View student profile information.
 8. Log out when finished.
 
+## Local startup checks
+
+If the frontend loads but cannot connect to the API, open
+http://localhost:8000/health to check that FastAPI is running.
+If registration or assignment requests still fail, check
+http://localhost:8000/db-health to verify the MongoDB connection.
+Open the frontend at http://localhost:5173 once both checks respond.
+
 ## Automated Testing
 
 Run the backend test suite:
